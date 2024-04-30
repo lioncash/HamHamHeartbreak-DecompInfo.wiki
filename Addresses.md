@@ -20,5 +20,8 @@ List of addresses for various aspects of Ham Ham Heartbreak
 
 
 ## Data
-`03007FFC` - Interrupt vector buffer pointer
-`0846A188` - String table (dunno the format yet)
+
+| Address    | Description                         |
+|:----------:|:------------------------------------|
+| `03007FFC` | Interrupt vector buffer pointer     |
+| `0846A188` | String table (dunno the format yet) |
