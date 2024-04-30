@@ -25,3 +25,5 @@ List of addresses for various aspects of Ham Ham Heartbreak
 |:----------:|:------------------------------------|
 | `03007FFC` | Interrupt vector buffer pointer     |
 | `0846A188` | String table (dunno the format yet) |
+
+- Why do the strings have 0xCB in them to denote spaces (or hyphens?). AFAIK, this doesn't match up with any encoding, so is this bespoke string handling?
