@@ -6,6 +6,7 @@ List of addresses for various aspects of Ham Ham Heartbreak
 |:----------:|:--------------------------------------|
 | `080000C0` | Entry point                           |
 | `080000FC` | Interrupt handler                     |
+| `080001A4` | Game main function                    |
 | `080E55F8` | ArcTan2                               |
 | `080E55FC` | CpuFastSet                            |
 | `080E5600` | CpuSet                                |
@@ -19,4 +20,5 @@ List of addresses for various aspects of Ham Ham Heartbreak
 
 
 ## Data
+`03007FFC` - Interrupt vector buffer pointer
 `0846A188` - String table (dunno the format yet)
