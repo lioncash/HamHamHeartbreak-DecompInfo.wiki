@@ -11,7 +11,7 @@ List of addresses for various aspects of Ham Ham Heartbreak
 | `080E55FC` | CpuFastSet                            |
 | `080E5600` | CpuSet                                |
 | `080E5604` | Div                                   |
-| `080E5608` | DivArm?                               |
+| `080E5608` | DivRem                               |
 | `080E5610` | LZ77UnCompReadNormalWrite16bit (VRAM) |
 | `080E5614` | LZ77UnCompReadNormalWrite8bit  (WRAM) |
 | `080E5618` | ObjAffineSet                          |
