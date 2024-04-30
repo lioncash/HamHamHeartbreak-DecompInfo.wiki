@@ -27,3 +27,4 @@ List of addresses for various aspects of Ham Ham Heartbreak
 | `0846A188` | String table (dunno the format yet) |
 
 - Why do the strings have 0xCB in them to denote spaces (or hyphens?). AFAIK, this doesn't match up with any encoding, so is this bespoke string handling?
+  - We assume so, since strings like gossip-P will have the '-P' encoded as 0xCB 0x1B, so at the moment I assume this is string handling to signify adding a '-' and 'p' to the text handler (wild guess for now).
