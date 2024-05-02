@@ -21,10 +21,13 @@ List of addresses for various aspects of Ham Ham Heartbreak
 
 ## Data
 
-| Address    | Description                         |
-|:----------:|:------------------------------------|
-| `03007FFC` | Interrupt vector buffer pointer     |
-| `0846A188` | String table (dunno the format yet) |
+| Address    | Description                                                   |
+|:----------:|:--------------------------------------------------------------|
+| `03003E60` | Seems to be a `SoundArea` struct?                             |
+| `03007FF0` | Sound buffer address (pointer to a `SoundArea`? Seems like it |
+| `03007FF8` | Interrupt check flag                                          |
+| `03007FFC` | Interrupt vector buffer pointer                               |
+| `0846A188` | String table (dunno the format yet)                           |
 
 - Why do the strings have 0xCB in them to denote spaces (or hyphens?). AFAIK, this doesn't match up with any encoding, so is this bespoke string handling?
   - We assume so, since strings like gossip-P will have the '-P' encoded as 0xCB 0x1B, so at the moment I assume this is string handling to signify adding a '-' and 'p' to the text handler (wild guess for now).
